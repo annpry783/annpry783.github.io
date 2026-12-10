@@ -4,7 +4,7 @@
 
 .portfolio h2 {
   font-size: 48px;
-  margin-bottom: 20px;
+  margin-bottom: 36px;
 }
 
 /* Назва категорії (Зін, Стікери, Картки тощо) */
@@ -92,11 +92,41 @@
 .category-desc {
   margin-top: 14px;
   margin-bottom: 14px;
-  max-width: 370px;
-  font-size: 11px;
+  max-width: 555px;
+  font-size: 16.5px;
   font-weight: 200;
   line-height: 1.5;
   opacity: 1; /* трохи тихіше за заголовки, щоб не конкурувало з роботами */
+}
+
+/* Зін і стікери закінчуються на одній лінії (тільки десктоп) */
+@media (min-width: 769px) {
+  .portfolio-item {
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* у flex відступи не зливаються, тому компенсуємо (10 + 4 = як було 14) */
+  .portfolio-item .category-desc {
+    margin-top: 4px;
+  }
+
+  /* посилання на відео займає весь залишок висоти */
+  .portfolio-item > .lightgallery-item {
+    position: relative;
+    display: block;
+    flex: 1;
+    min-height: 200px;
+  }
+
+  /* прев'ю зіну заповнює цей блок */
+  .portfolio-item > .lightgallery-item img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
 }
 
 /* Планшети та ноутбуки */
@@ -119,9 +149,8 @@
   }
 
   .portfolio h2 {
-    font-size: 32px;
-    margin-top: 0;
-    margin-bottom: 24px;
+    font-size: 48px;
+    margin-bottom: 36px;
   }
 
   .portfolio-group {

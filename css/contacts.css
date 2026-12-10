@@ -31,7 +31,7 @@
 }
 
 .social-card img {
-  width: 100px; /* було 100x — друкарська помилка */
+  width: 100px;
   height: 100px;
   object-fit: contain;
 }

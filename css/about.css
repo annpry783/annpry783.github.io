@@ -19,17 +19,18 @@
 
 .about-text h2 {
   font-size: 48px;
-  margin-bottom: 20px;
+  margin-bottom: 36px;
 }
 
 .about-text p {
-  font-size: 16px;
+  font-size: 20px;
   line-height: 1.6;
+  margin-top: 0;
   margin-bottom: 16px;
 }
 
 .about-text h3 {
-  font-size: 20px;
+  font-size: 25px;
   margin-top: 10px;
   margin-bottom: 30px;
 }
@@ -37,12 +38,12 @@
 .skills-icons {
   display: flex;
   flex-wrap: wrap;
-  gap: 26.55px;
+  gap: 33px;
 }
 
 .skills-icons img {
-  width: 66.36px;
-  height: 66.36px;
+  width: 83px;
+  height: 83px;
   object-fit: contain;
 }
 
@@ -51,8 +52,8 @@
 }
 
 .about-avatar img {
-  width: 400px;
-  height: 400px;
+  width: 500px;
+  height: 500px;
   border-radius: 50%;
   object-fit: cover;
 }
