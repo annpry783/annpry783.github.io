@@ -144,3 +144,6 @@
     max-width: none;
   }
 }
+.lightgallery-item {
+  cursor: pointer;
+}

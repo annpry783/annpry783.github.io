@@ -17,7 +17,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geologica:wght@400;500;200&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geologica:wght@200;400;500&display=swap" rel="stylesheet">
   <link rel="icon" href="./images/favicon.png" />
 
 
@@ -27,6 +27,8 @@
   <link rel="stylesheet" href="./css/about.css" />
   <link rel="stylesheet" href="./css/portfolio.css" />
   <link rel="stylesheet" href="./css/contacts.css" />
+
+  <link rel="stylesheet" href="./lightgalery/css/lightgallery-bundle.css" />
 
 
 </head>
@@ -108,10 +110,25 @@
             боки, але спільні спогади залишаються нитками, що продовжують поєднувати давніх друзів.
           </p>
 
-          <video autoplay loop muted playsinline preload="metadata" width="100%">
-            <source src="./zin.mp4" type="video/mp4" />
-          </video>
 
+          <!-- <a data-lg-size="1280-720"
+            data-video='{"source": [{"src":"/videos/video1.mp4", "type":"video/mp4"}], "attributes": {"preload": false, "controls": true}}'
+            data-poster="/images/demo/html5-video-poster.jpg"
+            data-sub-html="<h4>'Peck Pocketed' by Kevin Herron | Disney Favorite</h4>">
+            <img width="300" height="100" class="img-responsive" src="/images/demo/html5-video-poster.jpg" />
+          </a> -->
+
+
+
+          <!-- <video autoplay loop muted playsinline preload="metadata" width="100%">
+            <source src="./zin.mp4" type="video/mp4" />
+          </video> -->
+
+
+          <a class="lightgallery-item" data-lg-size="2880-2160" data-poster="./images/preview.jpg"
+            data-video='{"source": [{"src":"./zin.mp4", "type":"video/mp4"}], "attributes": {"preload": false, "controls": true, "playsinline": true}}'>
+            <img src="./images/preview.jpg" alt="Video" />
+          </a>
 
 
         </div>
@@ -123,8 +140,10 @@
             опорою, турботою, затишком і підтримкою, що і є справжньою удачею, яку він так береже.
           </p>
           <div class="stickers-row">
-            <img src="./images/stickers1.webp" alt="Стікери 1" loading="lazy" decoding="async" />
-            <img src="./images/stickers2.webp" alt="Стікери 2" loading="lazy" decoding="async" />
+            <a href="./images/stickers1.png" class="lightgallery-item"><img src="./images/stickers1.webp"
+                alt="Стікери 1" loading="lazy" decoding="async" /></a>
+            <a href="./images/stickers2.png" class="lightgallery-item"><img src="./images/stickers2.webp"
+                alt="Стікери 2" loading="lazy" decoding="async" /></a>
           </div>
 
 
@@ -141,16 +160,29 @@
           мови
           квітів.
         </p>
+
+
+
+
         <div class="cards-grid">
-          <img src="./images/card1.webp" alt="Картка 1" loading="lazy" decoding="async" />
-          <img src="./images/card2.webp" alt="Картка 2" loading="lazy" decoding="async" />
-          <img src="./images/card3.webp" alt="Картка 3" loading="lazy" decoding="async" />
-          <img src="./images/card4.webp" alt="Картка 4" loading="lazy" decoding="async" />
-          <img src="./images/card5.webp" alt="Картка 5" loading="lazy" decoding="async" />
-          <img src="./images/card6.webp" alt="Картка 6" loading="lazy" decoding="async" />
-          <img src="./images/card7.webp" alt="Картка 7" loading="lazy" decoding="async" />
-          <img src="./images/card8.webp" alt="Картка 8" loading="lazy" decoding="async" />
-          <img src="./images/card9.webp" alt="Картка 9" loading="lazy" decoding="async" />
+          <a href="images/card1.jpg" class="lightgallery-item"><img src="./images/card1.webp" alt="Картка 1"
+              loading="lazy" decoding="async" /></a>
+          <a href="images/card2.jpg" class="lightgallery-item"><img src="./images/card2.webp" alt="Картка 2"
+              loading="lazy" decoding="async" /></a>
+          <a href="images/card3.jpg" class="lightgallery-item"><img src="./images/card3.webp" alt="Картка 3"
+              loading="lazy" decoding="async" /></a>
+          <a href="images/card4.jpg" class="lightgallery-item"><img src="./images/card4.webp" alt="Картка 4"
+              loading="lazy" decoding="async" /></a>
+          <a href="images/card5.jpg" class="lightgallery-item"><img src="./images/card5.webp" alt="Картка 5"
+              loading="lazy" decoding="async" /></a>
+          <a href="images/card6.jpg" class="lightgallery-item"><img src="./images/card6.webp" alt="Картка 6"
+              loading="lazy" decoding="async" /></a>
+          <a href="images/card7.jpg" class="lightgallery-item"><img src="./images/card7.webp" alt="Картка 7"
+              loading="lazy" decoding="async" /></a>
+          <a href="images/card8.jpg" class="lightgallery-item"><img src="./images/card8.webp" alt="Картка 8"
+              loading="lazy" decoding="async" /></a>
+          <a href="images/card9.jpg" class="lightgallery-item"><img src="./images/card9.webp" alt="Картка 9"
+              loading="lazy" decoding="async" /></a>
         </div>
 
 
@@ -166,10 +198,14 @@
         </p>
 
         <div class="posters-grid">
-          <img src="./images/poster1.webp" alt="Постер 1" loading="lazy" decoding="async" />
-          <img src="./images/poster2.webp" alt="Постер 2" loading="lazy" decoding="async" />
-          <img src="./images/poster3.webp" alt="Постер 3" loading="lazy" decoding="async" />
-          <img src="./images/poster4.webp" alt="Постер 4" loading="lazy" decoding="async" />
+          <a href="./images/poster1.png" class="lightgallery-item"><img src="./images/poster1.webp" alt="Постер 1"
+              loading="lazy" decoding="async" /></a>
+          <a href="./images/poster2.jpg" class="lightgallery-item"><img src="./images/poster2.webp" alt="Постер 2"
+              loading="lazy" decoding="async" /></a>
+          <a href="./images/poster3.jpg" class="lightgallery-item"><img src="./images/poster3.webp" alt="Постер 3"
+              loading="lazy" decoding="async" /></a>
+          <a href="./images/poster4.png" class="lightgallery-item"><img src="./images/poster4.webp" alt="Постер 4"
+              loading="lazy" decoding="async" /></a>
         </div>
 
 
@@ -185,9 +221,12 @@
         </p>
 
         <div class="arts-grid">
-          <img src="./images/art1.webp" alt="Арт 1" loading="lazy" decoding="async" />
-          <img src="./images/art2.webp" alt="Арт 2" loading="lazy" decoding="async" />
-          <img src="./images/art3.webp" alt="Арт 3" loading="lazy" decoding="async" />
+          <a href="./images/art1.jpg" class="lightgallery-item"><img src="./images/art1.webp" alt="Арт 1" loading="lazy"
+              decoding="async" /></a>
+          <a href="./images/art2.jpg" class="lightgallery-item"><img src="./images/art2.webp" alt="Арт 2" loading="lazy"
+              decoding="async" /></a>
+          <a href="./images/art3.jpg" class="lightgallery-item"><img src="./images/art3.webp" alt="Арт 3" loading="lazy"
+              decoding="async" /></a>
         </div>
       </div>
 
@@ -218,6 +257,16 @@
       <div class="footer-bg"></div>
     </div>
   </div>
+
+  <script src="./lightgalery/lightgallery.min.js"></script>
+  <script src="./lightgalery/plugins/video/lg-video.min.js"></script>
+
+  <script>
+    lightGallery(document.getElementById('portfolio'), {
+      selector: 'a.lightgallery-item',
+      plugins: [lgVideo],
+    });
+  </script>
 
 </body>
 
